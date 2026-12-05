@@ -96,3 +96,9 @@ cd ..
 ## 许可与致谢
 
 本项目以 **GPL-3.0** 开源，见 [LICENSE](LICENSE)。感谢 JoeanAmier 和 [TikTokDownloader / DouK-Downloader](https://github.com/JoeanAmier/TikTokDownloader) 贡献者。此项目是独立的社区界面，与上游作者无隶属关系。请遵守上游的使用说明与适用法律，并仅下载有权保存的内容。
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
